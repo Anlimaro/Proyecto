@@ -1,0 +1,14 @@
+# Google Generative AI (Gemini)
+GOOGLE_API_KEY= ""
+
+# Supabase (opcional, requerido para registrar distribuidores)
+SUPABASE_URL= ''
+SUPABASE_SERVICE_ROLE_KEY=''
+
+# Base de datos Postgres usada por el backend
+donconfiado_db_user=postgres
+donconfiado_db_password=
+donconfiado_db_host=
+donconfiado_db_port=5432
+donconfiado_db_dbname=
+
